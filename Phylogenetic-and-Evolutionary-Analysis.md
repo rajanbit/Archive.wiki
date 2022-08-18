@@ -13,3 +13,5 @@
 ### Evolutionary Analysis
 
 [**HyPhy**](https://github.com/rajanbit/Archive/blob/main/TOOLS/HyPhy.txt): Analysis of genetic sequences using techniques in phylogenetics, molecular evolution, and machine learning.
+
+[**BEAST-2**](https://github.com/rajanbit/Archive/blob/main/TOOLS/beast2.txt): Estimates rooted, time-measured phylogenies using strict or relaxed molecular clock models
