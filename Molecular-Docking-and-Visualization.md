@@ -1,5 +1,7 @@
-**AutoDock Tools**: Set-up ligand and receptor for AutoDock docking.
+### Molecular Docking
+**[AutoDock Tools](https://github.com/rajanbit/Archive/blob/main/TOOLS/AutoDockTools.txt)**: Set-up ligand and receptor for AutoDock docking.
 
-**AutoDock Vina**: Protein-Ligand Docking.
+**[AutoDock Vina](https://github.com/rajanbit/Archive/blob/main/TOOLS/AutoDock_Vina.txt)**: Protein-Ligand Docking.
 
-**PyMOL**: Molecular visualization system.
+### Molecular Visualization
+**[PyMOL](https://github.com/rajanbit/Archive/blob/main/TOOLS/PyMOL.txt)**: Molecular visualization system.
