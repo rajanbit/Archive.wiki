@@ -7,3 +7,5 @@
 [**TYGS**](https://github.com/rajanbit/Archive/blob/main/TOOLS/TYGS.txt): Genome-based prokaryote Taxonomy.
 
 [**pairsnp**](https://github.com/rajanbit/Archive/blob/main/TOOLS/pairsnp.txt): Construct pairwise SNP distance matrices from multiple sequence alignments.
+
+[**snp-dists**](https://github.com/rajanbit/Archive/blob/main/TOOLS/snp-dists.txt): FASTA alignment to SNP distance matrix
