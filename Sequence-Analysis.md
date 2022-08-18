@@ -10,6 +10,8 @@
 ### NGS analysis
 [**fastp**](https://github.com/rajanbit/Archive/blob/main/TOOLS/fastp.txt): Preprocessing for FastQ file.
 
+[**seqtk**](https://github.com/rajanbit/Archive/blob/main/TOOLS/seqtk.txt): Processing sequences in the FASTA or FASTQ format
+
 ### Pan Genome Pipeline
 
 [**Roary**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Roary.txt): Calculates the pan genome and core genome.
