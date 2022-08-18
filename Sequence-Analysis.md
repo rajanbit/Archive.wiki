@@ -34,24 +34,24 @@
 
 ### Comparative genomics
 
-**OrthoVenn**: Comparison and annotation of orthologous gene clusters.
+[**OrthoVenn**](https://github.com/rajanbit/Archive/blob/main/TOOLS/OrthoVenn.txt): Comparison and annotation of orthologous gene clusters.
 
 ### Recombination
 
-**ClonalFrameML**: Inference of recombination in bacterial genomes.
+[**ClonalFrameML**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ClonalFrameML.txt): Inference of recombination in bacterial genomes.
 
-**Gubbins**: Recombination predictions in bacterial genomes.
+[**Gubbins**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Gubbins.txt): Recombination predictions in bacterial genomes.
 
 ### Antimicrobial resistance and lineage prediction
 
-**Mykrobe**: Prediction of Antimicrobial resistance and Lineage in Mycobacterium tuberculosis.
+[**Mykrobe**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Mykrobe.txt): Prediction of Antimicrobial resistance and Lineage in Mycobacterium tuberculosis.
 
-**RD-Analyzer**: In silico region of difference (RD) analysis of Mycobacterium tuberculosis complex.
+[**RD-Analyzer**](https://github.com/rajanbit/Archive/blob/main/TOOLS/RD-Analyzer.txt): In silico region of difference (RD) analysis of Mycobacterium tuberculosis complex.
 
 ### Mobile Genetic Elements (MGEs) Analysis
 
-**MobileElementFinder**: Identify Mobile Genetic Elements (MGEs) in Bacterial Genome
+[**MobileElementFinder**](https://github.com/rajanbit/Archive/blob/main/TOOLS/MobileElementFinder.txt): Identify Mobile Genetic Elements (MGEs) in Bacterial Genome
 
-**PHAST (PHAge Search Tool)**: Identify, annotate and graphically display prophage sequences within bacterial genomes or plasmids (Online).
+[**PHAST (PHAge Search Tool)**](https://github.com/rajanbit/Archive/blob/main/TOOLS/PHAST.txt): Identify, annotate and graphically display prophage sequences within bacterial genomes or plasmids (Online).
 
-**ISEScan**:  Identify IS (Insertion Sequence) elements in genome.
+[**ISEScan**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ISEScan.txt):  Identify IS (Insertion Sequence) elements in genome.
