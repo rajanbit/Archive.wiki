@@ -6,10 +6,10 @@
 
 [**Vim**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Vim.txt): Text editor for terminal.
 
-**Miniconda**: Package management system and environment management system.
+[**Miniconda**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Miniconda.txt): Package management system and environment management system.
 
-**InteractiVenn**: Tool to create Venn diagrams.
+[**InteractiVenn**](https://github.com/rajanbit/Archive/blob/main/TOOLS/%20InteractiVenn.txt): Tool to create Venn diagrams.
 
-**create_env**: Method for creating an environment in conda.
+[**create_env**](https://github.com/rajanbit/Archive/blob/main/TOOLS/create_env.txt): Method for creating an environment in conda.
 
-**Django**: Python based web framework
+[**Django**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Django.txt): Python based web framework
