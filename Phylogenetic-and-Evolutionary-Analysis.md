@@ -4,6 +4,8 @@
 
 [**RAxML-NG**](https://github.com/rajanbit/Archive/blob/main/TOOLS/RAxML-NG.txt): Phylogenetic tree inference tool which uses maximum-likelihood (ML) optimality criterion.
 
+[**IQ-TREE**](https://github.com/rajanbit/Archive/blob/main/TOOLS/iqtree.txt): Phylogenomic inference
+
 [**SplitsTree**](https://github.com/rajanbit/Archive/blob/main/TOOLS/SplitsTree.txt): Compute Phylogenetic Networks.
 
 [**FigTree**](https://github.com/rajanbit/Archive/blob/main/TOOLS/FigTree.txt): Tool to graphically view phylogenetic trees.
