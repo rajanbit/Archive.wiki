@@ -8,4 +8,6 @@
 
 [**pairsnp**](https://github.com/rajanbit/Archive/blob/main/TOOLS/pairsnp.txt): Construct pairwise SNP distance matrices from multiple sequence alignments.
 
-[**snp-dists**](https://github.com/rajanbit/Archive/blob/main/TOOLS/snp-dists.txt): FASTA alignment to SNP distance matrix
+[**snp-dists**](https://github.com/rajanbit/Archive/blob/main/TOOLS/snp-dists.txt): FASTA alignment to SNP distance matrix.
+
+[**pangolin**](https://github.com/rajanbit/Archive/blob/main/TOOLS/pangolin.txt): Dynamic nomenclature of SARS-CoV-2 lineages
