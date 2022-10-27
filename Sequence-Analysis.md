@@ -40,6 +40,8 @@
 
 [**OrthoVenn**](https://github.com/rajanbit/Archive/blob/main/TOOLS/OrthoVenn.txt): Comparison and annotation of orthologous gene clusters.
 
+[**Easyfig**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Easyfig.txt): Make genome comparison figure
+
 ### Recombination
 
 [**ClonalFrameML**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ClonalFrameML.txt): Inference of recombination in bacterial genomes.
