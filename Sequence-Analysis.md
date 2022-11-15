@@ -42,6 +42,8 @@
 
 [**Easyfig**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Easyfig.txt): Make genome comparison figure
 
+[**QUAST**](https://github.com/rajanbit/Archive/blob/main/TOOLS/quast.txt): Genome assembly evaluation tool
+
 ### Recombination
 
 [**ClonalFrameML**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ClonalFrameML.txt): Inference of recombination in bacterial genomes.
