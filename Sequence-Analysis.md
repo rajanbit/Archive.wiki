@@ -32,6 +32,8 @@
 
 [**Prokka**](https://github.com/rajanbit/Archive/blob/main/TOOLS/prokka.txt): Rapid prokaryotic genome annotation.
 
+[**CRISPRCasFinder**](https://github.com/rajanbit/Archive/blob/main/TOOLS/CRISPRCasFinder.txt): Detect CRISPR repeats and cas genes from the bacterial genomic sequence
+
 ### Motif Finder
 
 [**FIMO**](https://github.com/rajanbit/Archive/blob/main/TOOLS/FIMO.txt): Searches a set of sequences for occurrences of known motifs.
