@@ -7,6 +7,8 @@
 
 [**Mauve**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Mauve.txt): Tool to create multiple sequence alignment based on progressive alignment and alignment display. 
 
+[**ClustalW**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ClustalW.txt): Multiple Sequence Alignment.
+
 ### NGS analysis
 [**fastp**](https://github.com/rajanbit/Archive/blob/main/TOOLS/fastp.txt): Preprocessing for FastQ file.
 
