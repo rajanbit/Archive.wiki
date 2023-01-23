@@ -13,3 +13,5 @@
 [**create_env**](https://github.com/rajanbit/Archive/blob/main/TOOLS/create_env.txt): Method for creating an environment in conda.
 
 [**Django**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Django.txt): Python based web framework
+
+[**PDFtk**](https://github.com/rajanbit/Archive/blob/main/TOOLS/pdftk.txt): PDF document manipulation
