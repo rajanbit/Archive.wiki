@@ -2,6 +2,8 @@
 
 [**R-Base**](https://github.com/rajanbit/Archive/blob/main/TOOLS/R-Base.txt): R package for Linux & Conda.
 
+[**Snakemake**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Snakemake.txt): Workflow management system
+
 [**Terminator**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Terminator.txt): Open-source terminal emulator (run multiple terminals).
 
 [**Vim**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Vim.txt): Text editor for terminal.
