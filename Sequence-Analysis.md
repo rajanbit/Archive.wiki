@@ -10,6 +10,9 @@
 [**ClustalW**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ClustalW.txt): Multiple Sequence Alignment.
 
 ### NGS analysis
+
+[**Sambamba**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Sambamba.txt): Processing of NGS alignment formats 
+
 [**fastp**](https://github.com/rajanbit/Archive/blob/main/TOOLS/fastp.txt): Preprocessing for FastQ file.
 
 [**seqtk**](https://github.com/rajanbit/Archive/blob/main/TOOLS/seqtk.txt): Processing sequences in the FASTA or FASTQ format
@@ -25,6 +28,8 @@
 [**Scoary**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Scoary.txt): Pan-genome wide association studies (Pan-GWAS).
 
 ### SNP Analysis
+
+[**SnpEff**](https://github.com/rajanbit/Archive/blob/main/TOOLS/SnpEff.txt): Genomic variant annotations and functional effect prediction
 
 [**Snippy**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Snippy.txt): Finds SNPs between a haploid reference genome and sequence isolates.
 
