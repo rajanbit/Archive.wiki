@@ -19,3 +19,5 @@
 [**Django**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Django.txt): Python based web framework
 
 [**PDFtk**](https://github.com/rajanbit/Archive/blob/main/TOOLS/pdftk.txt): PDF document manipulation
+
+[**Streamlit**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Streamlit.txt): Building and sharing of data apps
