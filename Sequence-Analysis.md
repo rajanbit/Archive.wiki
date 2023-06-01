@@ -41,6 +41,10 @@
 
 [**CRISPRCasFinder**](https://github.com/rajanbit/Archive/blob/main/TOOLS/CRISPRCasFinder.txt): Detect CRISPR repeats and cas genes from the bacterial genomic sequence
 
+[**RNAmmer**](https://github.com/rajanbit/Archive/blob/main/TOOLS/RNAmmer.txt): Predict and annotate ribosomal RNA
+
+[**Ribodetector**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ribodetector.txt): Detect and remove rRNA sequences from metagenomeic, metatranscriptomic, and ncRNA sequencing data
+
 ### Motif Finder
 
 [**FIMO**](https://github.com/rajanbit/Archive/blob/main/TOOLS/FIMO.txt): Searches a set of sequences for occurrences of known motifs.
