@@ -11,6 +11,8 @@
 
 ### NGS analysis
 
+[**ART**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ART.txt): Next-generation sequencing read simulator 
+
 [**Sambamba**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Sambamba.txt): Processing of NGS alignment formats 
 
 [**fastp**](https://github.com/rajanbit/Archive/blob/main/TOOLS/fastp.txt): Preprocessing for FastQ file.
