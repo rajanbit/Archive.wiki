@@ -11,6 +11,10 @@
 
 ### NGS analysis
 
+[**BWA**](https://github.com/rajanbit/Archive/blob/main/TOOLS/bwa.txt): Used for mapping NGS reads against large reference genome
+
+[**BWA-MEM2**](https://github.com/rajanbit/Archive/blob/main/TOOLS/bwa-mem2.txt): Used for mapping NGS reads against large reference genome (Faster than BWA)
+
 [**ART**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ART.txt): Next-generation sequencing read simulator 
 
 [**Sambamba**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Sambamba.txt): Processing of NGS alignment formats 
