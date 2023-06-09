@@ -11,6 +11,8 @@
 
 ### NGS analysis
 
+[**Samtools**](https://github.com/rajanbit/Archive/blob/main/TOOLS/samtools.txt): Used for manipulating NGS data 
+
 [**BWA**](https://github.com/rajanbit/Archive/blob/main/TOOLS/bwa.txt): Used for mapping NGS reads against large reference genome
 
 [**BWA-MEM2**](https://github.com/rajanbit/Archive/blob/main/TOOLS/bwa-mem2.txt): Used for mapping NGS reads against large reference genome (Faster than BWA)
