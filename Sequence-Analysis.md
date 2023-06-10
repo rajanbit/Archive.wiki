@@ -17,6 +17,8 @@
 
 [**BWA-MEM2**](https://github.com/rajanbit/Archive/blob/main/TOOLS/bwa-mem2.txt): Used for mapping NGS reads against large reference genome (Faster than BWA)
 
+[**wgsim**](https://github.com/rajanbit/Archive/blob/main/TOOLS/wgsim.txt): Simulate sequence reads from a reference genome
+
 [**ART**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ART.txt): Next-generation sequencing read simulator 
 
 [**Sambamba**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Sambamba.txt): Processing of NGS alignment formats 
