@@ -86,3 +86,6 @@
 [**PHAST (PHAge Search Tool)**](https://github.com/rajanbit/Archive/blob/main/TOOLS/PHAST.txt): Identify, annotate and graphically display prophage sequences within bacterial genomes or plasmids (Online).
 
 [**ISEScan**](https://github.com/rajanbit/Archive/blob/main/TOOLS/ISEScan.txt):  Identify IS (Insertion Sequence) elements in genome.
+
+### AI models for Genomics
+[**Kipoi**](https://github.com/rajanbit/Archive/blob/main/TOOLS/kipoi.txt): Model zoo for genomics
