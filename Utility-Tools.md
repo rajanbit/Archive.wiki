@@ -21,3 +21,5 @@
 [**PDFtk**](https://github.com/rajanbit/Archive/blob/main/TOOLS/pdftk.txt): PDF document manipulation
 
 [**Streamlit**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Streamlit.txt): Building and sharing of data apps
+
+[**VIA**](https://github.com/rajanbit/Archive/blob/main/TOOLS/VIA.txt): Manual annotation of image for DL based segmentation task
