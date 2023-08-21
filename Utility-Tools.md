@@ -23,3 +23,5 @@
 [**Streamlit**](https://github.com/rajanbit/Archive/blob/main/TOOLS/Streamlit.txt): Building and sharing of data apps
 
 [**VIA**](https://github.com/rajanbit/Archive/blob/main/TOOLS/VIA.txt): Manual annotation of image for DL based segmentation task
+
+[**Detectron2**](https://github.com/rajanbit/Archive/blob/main/TOOLS/detectron2.txt): Image detection and segmentation
